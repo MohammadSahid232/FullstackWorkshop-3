@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "da1c",
+      "title": "king",
+      "genre": "sci-fi",
+      "year": 2026
+    },
+    {
+      "id": "2eee",
+      "title": "animal",
+      "genre": "sci-fi",
+      "year": 2025
+    },
+    {
+      "id": "43a8",
+      "title": "MONKEY KING",
+      "genre": "SCI FI",
+      "year": 2023
+    }
+  ]
+}
